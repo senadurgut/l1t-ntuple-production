@@ -1,0 +1,15 @@
+universe              = vanilla
+executable            = run_nano.sh
+arguments             = $(LFN) $(ProcId)
+environment           = "CMSSW_DIR=$ENV(CMSSW_BASE) WORK=$ENV(PWD)"
+transfer_input_files  = /afs/cern.ch/user/s/sedurgut/private/x509up
+request_cpus          = 2
+request_memory        = 4000
++JobFlavour           = "workday"
+max_retries           = 2
+should_transfer_files = YES
+when_to_transfer_output = ON_EXIT
+output                = logs/job_$(ProcId).out
+error                 = logs/job_$(ProcId).err
+log                   = logs/jobs_$(ClusterId).log
+queue LFN from files_TTToSemiLepton.txt

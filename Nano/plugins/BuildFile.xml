@@ -1,0 +1,9 @@
+<use name="DataFormats/L1TParticleFlow"/>
+<use name="DataFormats/NanoAOD"/>
+<use name="FWCore/Framework"/>
+<use name="FWCore/ParameterSet"/>
+<use name="CommonTools/Utils"/>
+<use name="PhysicsTools/NanoAOD"/>
+<library file="*.cc" name="L1METRegNanoPlugins">
+  <flags EDM_PLUGIN="1"/>
+</library>

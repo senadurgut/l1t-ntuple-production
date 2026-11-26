@@ -1,0 +1,6 @@
+x509up*
+*.root
+logs/
+test.sub
+files_test.txt
+README.local.md
